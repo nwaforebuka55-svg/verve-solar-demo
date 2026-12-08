@@ -235,7 +235,375 @@
     </div>
   </section>
 
-  <!-- ================= STEP 2 SECTIONS WILL GO HERE ================= -->
+    <!-- ================= INTERACTIVE LOAD CALCULATOR ================= -->
+  <section id="calculator" class="bg-softbg py-20 sm:py-24 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+
+      <div class="max-w-2xl mb-12">
+        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-ochre mb-2">
+          Interactive Sizing Tool
+        </p>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+          Calculate your exact solar size in 30 seconds.
+        </h2>
+        <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+          Tap the appliances you plan to run at the same time. We will calculate your peak load and prepare a direct WhatsApp quote for our engineers.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Left: Appliance List -->
+        <div class="lg:col-span-7 bg-white border border-slate-200 divide-y divide-slate-200 rounded-sm">
+          <div id="verve-appliance-list" class="divide-y divide-slate-200">
+            <!-- Populated via JS -->
+          </div>
+        </div>
+
+        <!-- Right: Live Recommendation Card -->
+        <div class="lg:col-span-5 bg-forest text-white p-7 sm:p-9 rounded-sm lg:sticky lg:top-24">
+          <div class="flex items-center justify-between border-b border-white/15 pb-4">
+            <span class="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-100/70">Recommended System</span>
+            <span id="verve-watts" class="text-xs font-semibold text-ochre">1,850W Peak</span>
+          </div>
+
+          <div class="py-6 border-b border-white/15">
+            <h3 id="verve-sys-name" class="font-display text-2xl sm:text-3xl font-bold text-white">
+              5.5kVA Hybrid Pro
+            </h3>
+            <p id="verve-sys-spec" class="mt-1.5 text-sm text-emerald-100/80">
+              10kWh LiFePO₄ Lithium &middot; 10 &times; 550W Panels
+            </p>
+            <p id="verve-sys-note" class="mt-4 text-sm text-emerald-100/75 leading-relaxed">
+              Includes a 30% safety buffer so your inverter handles AC startup surges without tripping.
+            </p>
+          </div>
+
+          <div class="py-5 border-b border-white/15">
+            <p class="text-xs font-semibold uppercase tracking-[0.14em] text-emerald-100/60 mb-2">Your Selected Load</p>
+            <p id="verve-summary" class="text-xs sm:text-sm text-white/90 leading-relaxed"></p>
+          </div>
+
+          <div class="pt-6 space-y-3">
+            <a id="verve-wa-btn" href="#" target="_blank" class="block w-full text-center bg-ochre hover:bg-ochrehover text-white font-semibold text-sm py-3.5 rounded-sm transition-colors">
+              Send Load to WhatsApp for Price
+            </a>
+            <button id="verve-reset-btn" type="button" class="block w-full text-center border border-white/25 hover:border-white text-emerald-100/80 hover:text-white text-xs font-semibold uppercase tracking-[0.14em] py-3 rounded-sm transition-colors">
+              Reset Appliances
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RECENT INSTALLATIONS ================= -->
+  <section id="projects" class="bg-white py-20 sm:py-24 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div class="max-w-2xl">
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-ochre mb-2">
+            Recent Installations
+          </p>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+            Neat setups built to last.
+          </h2>
+        </div>
+        <a href="https://wa.me/2348000000000?text=Hello%20Verve%20Energy%2C%20can%20I%20see%20more%20of%20your%20completed%20solar%20jobs%3F" target="_blank" class="text-sm font-semibold text-forest underline underline-offset-4 hover:text-ochre transition-colors">
+          See more completed jobs &rarr;
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <article class="border border-slate-200 bg-white rounded-sm overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+            alt="5.5kVA lithium solar installation in Magodo, Lagos"
+            class="w-full h-56 object-cover"
+          />
+          <div class="p-6">
+            <div class="flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">
+              <span>Magodo, Lagos</span>
+              <span class="text-forest">5.5kVA / 10kWh</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-slate-900">4-Bedroom Family Duplex</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Powers two 1.5HP inverter ACs, chest freezer, pumping machine, and home office 24/7 with zero fuel spend.
+            </p>
+          </div>
+        </article>
+
+        <article class="border border-slate-200 bg-white rounded-sm overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?auto=format&fit=crop&w=900&q=80"
+            alt="10kVA solar backup for pharmacy and clinic in Ring Road, Ibadan"
+            class="w-full h-56 object-cover"
+          />
+          <div class="p-6">
+            <div class="flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">
+              <span>Ring Road, Ibadan</span>
+              <span class="text-forest">10kVA / 20kWh</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-slate-900">Community Pharmacy &amp; Lab</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Keeps cold-chain fridges, lab analyzers, and customer cooling running silently through grid outages.
+            </p>
+          </div>
+        </article>
+
+        <article class="border border-slate-200 bg-white rounded-sm overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80"
+            alt="3.5kVA smart lithium backup in Gwarinpa, Abuja"
+            class="w-full h-56 object-cover"
+          />
+          <div class="p-6">
+            <div class="flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">
+              <span>Gwarinpa, Abuja</span>
+              <span class="text-forest">3.5kVA / 5kWh</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-slate-900">2-Bedroom Remote Work Flat</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Compact wall-mounted lithium setup running Starlink, workstations, fridge, and lighting cleanly in 24 hours.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ACCORDION ================= -->
+  <section id="faq" class="bg-softbg py-20 sm:py-24 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
+
+        <div class="lg:col-span-4">
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-ochre mb-2">
+            Common Questions
+          </p>
+          <h2 class="font-display text-3xl font-bold tracking-tight text-slate-900">
+            Straight answers before you buy.
+          </h2>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+            Have a specific question about your roof, existing inverter, or installment options? Message our lead engineer directly.
+          </p>
+          <a href="https://wa.me/2348000000000?text=Hello%20Verve%20Energy%2C%20I%20have%20a%20quick%20question%20about%20solar%20installation." target="_blank" class="mt-6 inline-block border border-forest text-forest hover:bg-forest hover:text-white font-semibold text-xs uppercase tracking-[0.14em] px-5 py-3 rounded-sm transition-colors">
+            Ask on WhatsApp
+          </a>
+        </div>
+
+        <div class="lg:col-span-8 border-t border-slate-300 divide-y divide-slate-300">
+
+          <div class="verve-faq-item">
+            <button type="button" aria-expanded="true" class="verve-faq-trigger w-full flex items-center justify-between gap-4 py-5 text-left">
+              <span class="font-display text-base sm:text-lg font-bold text-slate-900">
+                Can a 5.5kVA system run my air conditioner and pumping machine?
+              </span>
+              <span class="verve-faq-icon text-xl font-normal text-forest shrink-0">−</span>
+            </button>
+            <div class="verve-faq-panel pb-5 text-sm text-slate-600 leading-relaxed">
+              Yes. With a 10kWh LiFePO₄ lithium battery and 10 solar panels, our 5.5kVA Hybrid Pro comfortably carries 1–2 inverter ACs (1.5HP), a deep freezer, and a borehole pump without tripping.
+            </div>
+          </div>
+
+          <div class="verve-faq-item">
+            <button type="button" aria-expanded="false" class="verve-faq-trigger w-full flex items-center justify-between gap-4 py-5 text-left">
+              <span class="font-display text-base sm:text-lg font-bold text-slate-900">
+                Why do you recommend lithium batteries over tubular batteries?
+              </span>
+              <span class="verve-faq-icon text-xl font-normal text-forest shrink-0">+</span>
+            </button>
+            <div class="verve-faq-panel hidden pb-5 text-sm text-slate-600 leading-relaxed">
+              Lithium (LiFePO₄) batteries charge 3&times; faster, require zero acid/water maintenance, last 8–10 years, and come with a 5-year warranty. Tubular batteries typically need replacement every 18–24 months under heavy daily use.
+            </div>
+          </div>
+
+          <div class="verve-faq-item">
+            <button type="button" aria-expanded="false" class="verve-faq-trigger w-full flex items-center justify-between gap-4 py-5 text-left">
+              <span class="font-display text-base sm:text-lg font-bold text-slate-900">
+                How fast do you install after I confirm my order?
+              </span>
+              <span class="verve-faq-icon text-xl font-normal text-forest shrink-0">+</span>
+            </button>
+            <div class="verve-faq-panel hidden pb-5 text-sm text-slate-600 leading-relaxed">
+              Most home installations (3.5kVA and 5.5kVA) are completed and tested within 24 to 48 hours of site inspection and confirmation.
+            </div>
+          </div>
+
+          <div class="verve-faq-item">
+            <button type="button" aria-expanded="false" class="verve-faq-trigger w-full flex items-center justify-between gap-4 py-5 text-left">
+              <span class="font-display text-base sm:text-lg font-bold text-slate-900">
+                Will the system still work during rainy or cloudy days?
+              </span>
+              <span class="verve-faq-icon text-xl font-normal text-forest shrink-0">+</span>
+            </button>
+            <div class="verve-faq-panel hidden pb-5 text-sm text-slate-600 leading-relaxed">
+              Yes. Monocrystalline panels still generate power in daylight cloud cover, and our hybrid inverters automatically top up your battery from NEPA or your backup generator if prolonged rain reduces solar harvest.
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-forestdeep text-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-16 sm:py-20 border-b border-white/10">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+        <div class="max-w-xl">
+          <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight">
+            Ready to switch to quiet, 24/7 solar power?
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-emerald-100/75">
+            Message our engineers on WhatsApp for an honest load check and same-week installation.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3.5 shrink-0">
+          <a href="https://wa.me/2348000000000?text=Hello%20Verve%20Energy%2C%20I%20am%20ready%20to%20book%20a%20solar%20site%20inspection." target="_blank" class="inline-flex items-center justify-center bg-ochre hover:bg-ochrehover text-white font-semibold text-sm px-7 py-3.5 rounded-sm transition-colors">
+            Message on WhatsApp
+          </a>
+          <a href="tel:+2348000000000" class="inline-flex items-center justify-center border border-white/25 hover:border-white text-white font-medium text-sm px-7 py-3.5 rounded-sm transition-colors">
+            Call +234 800 000 0000
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-emerald-100/60">
+      <p>&copy; 2026 Verve Energy Systems. All rights reserved.</p>
+      <p>Built by <span class="text-white font-medium">Proficient Push</span></p>
+    </div>
+  </footer>
+
+  <!-- ================= CALCULATOR & FAQ SCRIPTS ================= -->
+  <script>
+    // Interactive Load Calculator
+    (function () {
+      const items = [
+        { name: 'Inverter AC (1.5HP)', note: 'Energy-saving split unit', watts: 1100, qty: 1, max: 8 },
+        { name: 'Fridge / Deep Freezer', note: 'Standard cooling appliance', watts: 250, qty: 1, max: 6 },
+        { name: 'Lights, Fans & TVs', note: 'Per living area / bedroom', watts: 300, qty: 1, max: 8 },
+        { name: 'Starlink, Router & Laptops', note: 'Workstation & internet', watts: 200, qty: 1, max: 10 },
+        { name: 'Borehole / Pumping Machine', note: '1HP – 1.5HP water pump', watts: 1000, qty: 0, max: 3 },
+        { name: 'Microwave / Washing Machine', note: 'Heavy domestic load', watts: 1200, qty: 0, max: 4 }
+      ];
+
+      const listEl = document.getElementById('verve-appliance-list');
+      const wattsEl = document.getElementById('verve-watts');
+      const nameEl = document.getElementById('verve-sys-name');
+      const specEl = document.getElementById('verve-sys-spec');
+      const noteEl = document.getElementById('verve-sys-note');
+      const summaryEl = document.getElementById('verve-summary');
+      const waBtn = document.getElementById('verve-wa-btn');
+      const resetBtn = document.getElementById('verve-reset-btn');
+
+      function render() {
+        listEl.innerHTML = items.map((item, i) => `
+          <div class="flex items-center justify-between gap-4 p-5">
+            <div>
+              <p class="font-semibold text-sm sm:text-base text-slate-900">${item.name}</p>
+              <p class="text-xs text-slate-500 mt-0.5">${item.note} &middot; ~${item.watts}W</p>
+            </div>
+            <div class="flex items-center gap-3 shrink-0">
+              <button type="button" data-i="${i}" data-d="-1" class="v-step w-9 h-9 border border-slate-300 hover:border-forest text-slate-900 flex items-center justify-center text-base rounded-sm">−</button>
+              <span class="w-5 text-center font-display font-bold text-sm text-slate-900">${item.qty}</span>
+              <button type="button" data-i="${i}" data-d="1" class="v-step w-9 h-9 border border-slate-300 hover:border-forest text-slate-900 flex items-center justify-center text-base rounded-sm">+</button>
+            </div>
+          </div>
+        `).join('');
+
+        document.querySelectorAll('.v-step').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.dataset.i);
+            const delta = Number(btn.dataset.d);
+            const next = items[idx].qty + delta;
+            if (next >= 0 && next <= items[idx].max) {
+              items[idx].qty = next;
+              render();
+              calc();
+            }
+          });
+        });
+      }
+
+      function calc() {
+        const total = items.reduce((s, x) => s + x.watts * x.qty, 0);
+        const active = items.filter(x => x.qty > 0);
+        wattsEl.textContent = `${total.toLocaleString()}W Peak`;
+
+        let sName = '3.5kVA Smart Lithium';
+        let sSpec = '5kWh LiFePO₄ Lithium · 6 × 550W Panels';
+        let sNote = 'Great for 1–2 bedroom flats and shops without heavy AC loads.';
+
+        if (total === 0) {
+          sName = 'Select Appliances';
+          sSpec = 'Tap + to add your daily loads';
+          sNote = 'Add at least one item to see your recommended inverter and battery size.';
+        } else if (total > 1600 && total <= 3800) {
+          sName = '5.5kVA Hybrid Pro';
+          sSpec = '10kWh LiFePO₄ Lithium · 10 × 550W Panels';
+          sNote = 'Includes a 30% safety buffer so your inverter handles AC startup surges smoothly.';
+        } else if (total > 3800 && total <= 7500) {
+          sName = '10kVA Commercial';
+          sSpec = '20kWh LiFePO₄ Lithium · 16 × 550W Panels';
+          sNote = 'Built for multi-AC duplexes, clinics, and offices needing 24/7 heavy backup.';
+        } else if (total > 7500) {
+          sName = '15kVA – 30kVA+ Custom';
+          sSpec = '30kWh+ Modular Lithium · Custom Array';
+          sNote = 'Requires a quick physical load audit to design custom three-phase storage.';
+        }
+
+        nameEl.textContent = sName;
+        specEl.textContent = sSpec;
+        noteEl.textContent = sNote;
+
+        const summary = active.length ? active.map(x => `${x.qty}× ${x.name}`).join(', ') : 'No appliances selected.';
+        summaryEl.textContent = summary;
+
+        const msg = total > 0
+          ? `Hello Verve Energy, I used your load calculator.\n\nRecommended: ${sName} (${sSpec})\nPeak Load: ${total}W\nAppliances: ${summary}\n\nPlease share pricing and next steps.`
+          : 'Hello Verve Energy, I need help sizing a solar system for my property.';
+        waBtn.href = `https://wa.me/2348000000000?text=${encodeURIComponent(msg)}`;
+      }
+
+      resetBtn.addEventListener('click', () => {
+        items.forEach(x => x.qty = 0);
+        render();
+        calc();
+      });
+
+      render();
+      calc();
+    })();
+
+    // FAQ Accordion
+    document.querySelectorAll('.verve-faq-trigger').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const panel = btn.nextElementSibling;
+        const icon = btn.querySelector('.verve-faq-icon');
+        const open = btn.getAttribute('aria-expanded') === 'true';
+
+        document.querySelectorAll('.verve-faq-trigger').forEach(o => {
+          o.setAttribute('aria-expanded', 'false');
+          o.nextElementSibling.classList.add('hidden');
+          o.querySelector('.verve-faq-icon').textContent = '+';
+        });
+
+        if (!open) {
+          btn.setAttribute('aria-expanded', 'true');
+          panel.classList.remove('hidden');
+          icon.textContent = '−';
+        }
+      });
+    });
+  </script>
+
 
   <script>
     const menuBtn = document.getElementById('mobile-menu-btn');
