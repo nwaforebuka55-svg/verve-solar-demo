@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verve Energy | Smart Solar &amp; Lithium Backup Systems</title>
+  <meta name="description" content="Reliable hybrid solar and lithium battery installations for homes, offices, and clinics. Use our load calculator to get an instant WhatsApp quote." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Outfit', 'sans-serif'],
+          },
+          colors: {
+            forest: '#0D3B2E',
+            forestdeep: '#08271E',
+            ochre: '#C28127',
+            ochrehover: '#A66B1D',
+            softbg: '#F6F7F5',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-slate-900 font-sans antialiased">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="sticky top-0 z-50 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+
+        <!-- Brand Wordmark -->
+        <a href="#" class="flex items-center gap-2.5">
+          <span class="w-3 h-7 bg-forest block"></span>
+          <div class="leading-none">
+            <span class="font-display font-bold text-xl tracking-tight text-forest block">VERVE</span>
+            <span class="text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-500 block mt-0.5">Energy Systems</span>
+          </div>
+        </a>
+
+        <!-- Desktop Links -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+          <a href="#packages" class="hover:text-forest transition-colors">Packages</a>
+          <a href="#calculator" class="hover:text-forest transition-colors">Load Calculator</a>
+          <a href="#projects" class="hover:text-forest transition-colors">Installations</a>
+          <a href="#faq" class="hover:text-forest transition-colors">FAQ</a>
+        </nav>
+
+        <!-- Desktop CTA -->
+        <div class="hidden md:flex items-center gap-4">
+          <a href="tel:+2348000000000" class="text-sm font-semibold text-slate-700 hover:text-forest">
+            +234 800 000 0000
+          </a>
+          <a href="#calculator" class="bg-forest hover:bg-forestdeep text-white text-sm font-semibold px-5 py-2.5 rounded-sm transition-colors">
+            Size Your System
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" aria-label="Menu" class="md:hidden text-forest p-2 border border-slate-200 rounded-sm">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-5 py-5 space-y-3">
+      <a href="#packages" class="block text-sm font-medium text-slate-800 py-1.5">Packages</a>
+      <a href="#calculator" class="block text-sm font-medium text-slate-800 py-1.5">Load Calculator</a>
+      <a href="#projects" class="block text-sm font-medium text-slate-800 py-1.5">Installations</a>
+      <a href="#faq" class="block text-sm font-medium text-slate-800 py-1.5">FAQ</a>
+      <div class="pt-3 border-t border-slate-100">
+        <a href="https://wa.me/2348000000000?text=Hello%20Verve%20Energy%2C%20I%20would%20like%20a%20solar%20installation%20quote." target="_blank" class="block w-full text-center bg-forest text-white text-sm font-semibold py-3 rounded-sm">
+          Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= FOREST GREEN HERO BAND ================= -->
+  <section class="bg-forest text-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-14 sm:py-20 lg:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Left Copy -->
+        <div class="lg:col-span-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-ochre mb-4">
+            Lagos &middot; Ibadan &middot; Ogun &middot; Abuja
+          </p>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[56px] font-bold tracking-tight leading-[1.08] text-white">
+            Dependable 24/7 solar power, sized honestly for your load.
+          </h1>
+
+          <p class="mt-5 text-base sm:text-lg text-emerald-100/80 leading-relaxed max-w-xl">
+            Stop guessing inverter sizes or burning money on fuel. Calculate your exact appliance load below and get a transparent lithium solar quote directly on WhatsApp.
+          </p>
+
+          <div class="mt-8 flex flex-col sm:flex-row gap-3.5">
+            <a href="#calculator" class="inline-flex items-center justify-center bg-ochre hover:bg-ochrehover text-white font-semibold text-sm sm:text-base px-7 py-3.5 rounded-sm transition-colors">
+              Calculate My Solar Size
+            </a>
+            <a href="https://wa.me/2348000000000?text=Hello%20Verve%20Energy%2C%20I%20want%20to%20speak%20with%20an%20engineer%20about%20a%20solar%20installation." target="_blank" class="inline-flex items-center justify-center border border-white/30 hover:border-white text-white font-medium text-sm sm:text-base px-7 py-3.5 rounded-sm transition-colors">
+              WhatsApp an Engineer
+            </a>
+          </div>
+
+          <!-- Clean Trust Metrics -->
+          <div class="mt-10 pt-8 border-t border-white/15 grid grid-cols-3 gap-4">
+            <div>
+              <p class="font-display text-2xl sm:text-3xl font-bold text-white">280+</p>
+              <p class="text-xs text-emerald-100/70 mt-0.5">Active Installs</p>
+            </div>
+            <div>
+              <p class="font-display text-2xl sm:text-3xl font-bold text-white">5 Years</p>
+              <p class="text-xs text-emerald-100/70 mt-0.5">Lithium Warranty</p>
+            </div>
+            <div>
+              <p class="font-display text-2xl sm:text-3xl font-bold text-white">48 Hrs</p>
+              <p class="text-xs text-emerald-100/70 mt-0.5">Setup Time</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Unobstructed Photo -->
+        <div class="lg:col-span-6">
+          <div class="border border-white/15 bg-forestdeep p-2 rounded-sm">
+            <img
+              src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=85"
+              alt="Clean residential monocrystalline solar array installation"
+              class="w-full h-[300px] sm:h-[420px] object-cover"
+            />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SOLAR PACKAGES ================= -->
+  <section id="packages" class="bg-white py-20 sm:py-24 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
+        <div class="max-w-2xl">
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-ochre mb-2">
+            Standard Packages
+          </p>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+            Proven lithium systems for homes and businesses.
+          </h2>
+        </div>
+        <p class="text-sm text-slate-600 max-w-md">
+          All installations include Tier-1 solar panels, genuine LiFePO₄ lithium batteries, surge protection, and neat conduit wiring.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+        <!-- Package 1 -->
+        <div class="border border-slate-200 bg-softbg p-8 flex flex-col justify-between rounded-sm">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">1–2 Bed Apartment / Shop</p>
+            <h3 class="font-display text-2xl font-bold text-slate-900 mt-1.5">3.5kVA Smart Lithium</h3>
+            <p class="text-sm text-slate-600 mt-1">5kWh Lithium Battery &middot; 6 &times; 550W Panels</p>
+
+            <ul class="mt-6 pt-6 border-t border-slate-200 space-y-2.5 text-sm text-slate-700">
+              <li>&bull; Runs TVs, fans, lights, Starlink, laptops &amp; fridge</li>
+              <li>&bull; Silent, instant changeover during NEPA outages</li>
+              <li>&bull; 5-year battery warranty &amp; mobile monitoring</li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-slate-200">
+            <a href="https://wa.me/2348000000000?text=Hello%20Verve%20Energy%2C%20please%20share%20pricing%20for%20the%203.5kVA%20Smart%20Lithium%20package." target="_blank" class="block w-full text-center border border-forest text-forest hover:bg-forest hover:text-white font-semibold text-sm py-3 rounded-sm transition-colors">
+              Get 3.5kVA Quote
+            </a>
+          </div>
+        </div>
+
+        <!-- Package 2 (Featured) -->
+        <div class="border-2 border-forest bg-white p-8 flex flex-col justify-between rounded-sm">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-ochre">Most Popular &middot; 3–4 Bed Home</p>
+            <h3 class="font-display text-2xl font-bold text-slate-900 mt-1.5">5.5kVA Hybrid Pro</h3>
+            <p class="text-sm text-slate-600 mt-1">10kWh Lithium Battery &middot; 10 &times; 550W Panels</p>
+
+            <ul class="mt-6 pt-6 border-t border-slate-200 space-y-2.5 text-sm text-slate-700">
+              <li>&bull; Powers 1–2 Inverter ACs (1.5HP), deep freezer &amp; borehole pump</li>
+              <li>&bull; Fast solar recharge built for full off-grid living</li>
+              <li>&bull; 5-year warranty + priority engineer support</li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-slate-200">
+            <a href="https://wa.me/2348000000000?text=Hello%20Verve%20Energy%2C%20please%20share%20pricing%20for%20the%205.5kVA%20Hybrid%20Pro%20package." target="_blank" class="block w-full text-center bg-forest hover:bg-forestdeep text-white font-semibold text-sm py-3 rounded-sm transition-colors">
+              Get 5.5kVA Quote
+            </a>
+          </div>
+        </div>
+
+        <!-- Package 3 -->
+        <div class="border border-slate-200 bg-softbg p-8 flex flex-col justify-between rounded-sm">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Clinics, Offices &amp; Duplexes</p>
+            <h3 class="font-display text-2xl font-bold text-slate-900 mt-1.5">10kVA Commercial</h3>
+            <p class="text-sm text-slate-600 mt-1">20kWh Lithium Bank &middot; 16 &times; 550W Panels</p>
+
+            <ul class="mt-6 pt-6 border-t border-slate-200 space-y-2.5 text-sm text-slate-700">
+              <li>&bull; Carries multiple ACs, office servers, and heavy appliances</li>
+              <li>&bull; Automatic generator sync and surge protection</li>
+              <li>&bull; Includes quarterly preventive maintenance checks</li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-slate-200">
+            <a href="https://wa.me/2348000000000?text=Hello%20Verve%20Energy%2C%20please%20share%20pricing%20for%20the%2010kVA%20Commercial%20package." target="_blank" class="block w-full text-center border border-forest text-forest hover:bg-forest hover:text-white font-semibold text-sm py-3 rounded-sm transition-colors">
+              Book Commercial Audit
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STEP 2 SECTIONS WILL GO HERE ================= -->
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>
